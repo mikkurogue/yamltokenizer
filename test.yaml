@@ -1,0 +1,10 @@
+name: John
+age: 30
+
+address:
+  city: Helsinki
+  zip: 00100
+
+items:
+  - apple
+  - banana

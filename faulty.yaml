@@ -1,0 +1,9 @@
+# faulty.yaml — indentation errors
+parent:
+  first:
+    child: 1
+   sibling: 2      # ERROR: indent 3, stack is [0,2,4] — partial dedent to non-existent level
+
+other:
+  - item1
+ 	- item2       # ERROR: tab used for indentation
